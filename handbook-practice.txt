@@ -1,0 +1,2 @@
+This file is part of my Git Handbook practice.
+I am learning how to contribute to an existing GitHub repository.
